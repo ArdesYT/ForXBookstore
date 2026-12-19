@@ -1,1 +1,16 @@
+# Függőségek
+node_modules/
+
+# Környezeti változók
 .env
+
+# macOS
+.DS_Store
+
+# Naplófájlok
+*.log
+
+# SQLite ideiglenes fájlok
+*.db-journal
+*.db-wal
+*.db-shm
